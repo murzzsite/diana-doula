@@ -94,7 +94,7 @@
 
   // Reveal on scroll
   const targets = document.querySelectorAll(
-    '.adv, .srv, .step, .object, .review, .contact-card, .faq__item, .form, .hero__card, .principle, .service, .premium'
+    '.adv, .srv, .step, .object, .review, .contact-card, .faq__item, .form, .hero__card, .principle, .service, .premium, .story__inner, .myth, .leadmagnet__inner, .matcher__row'
   );
   targets.forEach(el => el.classList.add('reveal'));
   const io = new IntersectionObserver(entries => {
