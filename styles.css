@@ -437,6 +437,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; color: var(--t
 }
 .service h3 { font-size: 22px; margin-bottom: 14px; }
 .service__desc { color: var(--text-muted); font-size: 15px; margin-bottom: 18px; }
+.service__subhead { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--accent-dark); margin-bottom: 10px; }
 .service__list { margin: 0 0 18px; }
 .service__list li {
   font-size: 14px;
@@ -500,6 +501,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; color: var(--t
   background: #fff;
 }
 .premium__list strong { color: #fff; }
+.premium__result { color: rgba(255,255,255,.92); font-size: 14px; font-style: italic; margin-top: 4px; }
 .premium__price {
   display: flex;
   flex-direction: column;
@@ -748,7 +750,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; color: var(--t
 .adv-grid .adv:nth-child(2), .services-grid .service:nth-child(2), .myths-grid .myth:nth-child(2), .reviews-grid .review:nth-child(2), .steps .step:nth-child(2) { transition-delay: .08s; }
 .adv-grid .adv:nth-child(3), .services-grid .service:nth-child(3), .myths-grid .myth:nth-child(3), .reviews-grid .review:nth-child(3), .steps .step:nth-child(3) { transition-delay: .16s; }
 .adv-grid .adv:nth-child(4), .services-grid .service:nth-child(4), .myths-grid .myth:nth-child(4), .steps .step:nth-child(4) { transition-delay: .24s; }
-.adv-grid .adv:nth-child(5), .steps .step:nth-child(5) { transition-delay: .32s; }
+.adv-grid .adv:nth-child(5), .steps .step:nth-child(5), .myths-grid .myth:nth-child(5) { transition-delay: .32s; }
 .adv-grid .adv:nth-child(6) { transition-delay: .4s; }
 .matcher__row:nth-child(1) { transition-delay: 0s; }
 .matcher__row:nth-child(2) { transition-delay: .06s; }
