@@ -211,10 +211,12 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; color: var(--t
 .hero__cta .btn--primary { animation: pulseGlow 2.6s ease-in-out infinite; }
 .hero__cta .btn--primary:hover { animation: none; }
 
-.hero__stats { display: flex; gap: 40px; flex-wrap: wrap; }
+.hero__stats { display: flex; gap: 32px; flex-wrap: wrap; }
 .stat { display: flex; flex-direction: column; }
 .stat__num { font-family: var(--font-head); font-size: 34px; font-weight: 700; color: var(--accent-dark); }
-.stat__label { font-size: 14px; color: var(--text-muted); }
+.stat__num-wrap { display: flex; align-items: baseline; }
+.stat__plus { font-family: var(--font-head); font-size: 22px; font-weight: 700; color: var(--accent-dark); margin-left: 1px; }
+.stat__label { font-size: 14px; color: var(--text-muted); max-width: 140px; }
 
 .hero__card {
   position: relative;
@@ -535,8 +537,27 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; color: var(--t
   letter-spacing: .06em;
   color: var(--text-muted);
 }
-.price-row div:last-child { font-weight: 700; color: var(--accent-dark); text-align: right; }
+.price-row div:last-child {
+  font-weight: 700;
+  color: var(--accent-dark);
+  text-align: right;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
 .price-row--head div:last-child { color: var(--text-muted); }
+.price-badge {
+  background: var(--text);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
 
 /* PROCESS */
 .process { padding: 96px 0; }
@@ -776,7 +797,7 @@ h1, h2, h3, h4 { font-family: var(--font-head); font-weight: 700; color: var(--t
   .adv-grid, .services-grid, .reviews-grid, .myths-grid { grid-template-columns: 1fr; }
   .hero__stats { gap: 24px; }
   .price-row { grid-template-columns: 1fr; gap: 4px; text-align: left; }
-  .price-row div:last-child { text-align: left; }
+  .price-row div:last-child { text-align: left; justify-content: flex-start; }
   .footer__inner { grid-template-columns: 1fr; }
   .premium { padding: 28px; }
 }
